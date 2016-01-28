@@ -2,6 +2,7 @@
 
 1. [Node.js](https://nodejs.org/)
 2. Python/Numpy/Scipy/Matplotlib (Suggested: [Enthought Canopy](https://store.enthought.com/downloads/)) 
+3. GCC
 
 ### Retrieve code ### 
    git clone https://github.com/Sable/wu-wei-benchmark-toolkit
