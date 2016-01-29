@@ -12,7 +12,7 @@
 | configuration    | Combination of artifacts and their associated parameters necessary for performing an action |
 | environment      | Additional virtualization layer executing on top of a platform (or another environment) a benchmark might execute on |
 | experiment       | Combination of a configuration and experimental parameters that determine what, where, and how an implementation is to be executed |
-| implementation   | Implementation of a benchmark in a specific language (ex: C, assembly) and packaged in a particular format (ex: text file, binary, webpage) |
+| implementation   | Realization of a benchmark in a specific language (ex: C, assembly) and packaged in a particular format (ex: text file, binary, webpage) which might be directly runnable or not |
 | platform         | Hardware and (native) OS combination for the machine to run benchmarks on |
 | report           | Collection of figure(s) and the configuration that was used to produce them |
 | run              | Execution report (ex: timing results, memory usage, etc.) and the experiment that produced it |
