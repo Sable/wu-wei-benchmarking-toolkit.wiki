@@ -1,6 +1,6 @@
 | Terminology      | Definition |
 | :--------------- | :--------- |
-| artifact         | Elementary component |
+| artifact         | Elementary component with a file representation and associated JSON meta-information |
 | repository       | Collection of artifacts on the file system |
 | action           | Operation that can be performed on artifact(s) |
 
