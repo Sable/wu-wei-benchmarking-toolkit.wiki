@@ -14,12 +14,15 @@
 | experiment       | Combination of a configuration and experimental parameters that determine what, where, and how an implementation is to be executed |
 | implementation   | Implementation of a benchmark in a specific language (ex: C, assembly) and packaged in a particular format (ex: text file, binary, webpage) |
 | platform         | Hardware and (native) OS combination for the machine to run benchmarks on |
+| report           | Collection of figure(s) and the configuration that was used to produce them |
 | run              | Execution report (ex: timing results, memory usage, etc.) and the experiment that produced it |
 
 | Actions          | Definition |
 | :--------------- | :--------- |
 | building         | Creation, from a configuration, of an implementation that is executable on an environment |
-| running          | Execution of an implementation on a stack of environment(s), and production of a run from the monitoring of its execution |
+| installing       | Retrieval, and initialization of an artifact in the repository |
 | reporting        | Aggregation of multiple compatible runs, selection of significant results, and production of  human-readable figure(s) from those results |
+| running          | Execution of an implementation on a stack of environment(s), and production of a run from the monitoring of its execution |
+
 
 
