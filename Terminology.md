@@ -1,7 +1,11 @@
-
-| Things           | Definition |
+| Terminology      | Definition |
 | :--------------- | :--------- |
-| artifact         | Elementary component of the benchmarking repository (ex: benchmark, implementation, compiler, environment, platform) | 
+| artifact         | Elementary component |
+| repository       | Collection of artifacts on the file system |
+| action           | Operation that can be performed on artifact(s) |
+
+| Artifacts        | Definition |
+| :--------------- | :--------- |
 | benchmark        | Abstract algorithm that performs a useful numerical task |
 | build            | Runnable implementation that is ready to be executed on an environment and the configuration that was used to create it |
 | compiler         | Program that processes a benchmark implementation to produce a new implementation (in the same or a different language) |
