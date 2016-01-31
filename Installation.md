@@ -6,7 +6,7 @@
    
     git clone https://github.com/Sable/wu-wei-benchmark-toolkit
     cd wu-wei-benchmark-toolkit
-    (sudo) npm link
+    npm link # (sudo) if necessary
 
 ### Testing the installation
    
