@@ -42,7 +42,7 @@ It needs to be a valid JSON file according to JSON linters, and have the followi
 
 | Name          | Type | Value           | Example  |
 | ------------- | ---- |:-------------: | -----:   |
-| type          | String | Specifies that the description file is for a benchmark |
+| type          | String | Specifies that the description file is for a benchmark | "benchmark" |
 | name          | String | Long name for the benchmark, should spell out acronyms  | "Lower-Upper Decomposition"   |
 | short-name    | String | Short, memorable, easy to remember, unique amongst the suite. Should be the same as the directory name for the benchmark | "lud"      |
 | description   | String | Long description of what the benchmark is computing | "In numerical analysis, Lower-Upper Decomposition [...]"|
