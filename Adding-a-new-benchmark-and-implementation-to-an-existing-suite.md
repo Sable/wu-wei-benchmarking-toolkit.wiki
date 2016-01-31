@@ -46,7 +46,7 @@ Create a runner file. The 'runner' handles the parsing of command-line arguments
 
 Create an 'implementation.json' description file:
 
-{
+    {
         "type": "implementation",
         "short-name":"c",
         "description":"Reference C implementation",
