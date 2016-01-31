@@ -109,10 +109,7 @@ Create an 'implementation.json' description file:
         ],
         "runner-source-file": { "file": "./runner.c" },
         "runner-arguments": [
-            {
-                "prefix":"-s ",
-                "value": { "expand": "/experiment/input-size" }
-            }
+            { "expand": "/experiment/input-size" }
         ]
     }
 
