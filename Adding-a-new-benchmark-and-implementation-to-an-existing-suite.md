@@ -23,3 +23,42 @@ The 'benchmark.json' description file should follow the [benchmark description f
           "large":30
        }
     }
+
+# Create a C language implementation
+
+Create the 'implementations' directory that will contain one (or more) language implementations:
+    
+    mkdir implementations
+    cd implementations
+
+Create a folder for the C implementation:
+    
+    mkdir c
+    cd c
+
+Create a file for the core computation. The 'core computation' is the compute-intensive section of the algorithm whose execution time we want to measure. Here is a sample C implementation:
+    
+    TODO
+
+Create a runner file. The 'runner' handles the parsing of command-line arguments and any input-output that is outside of the core computation we want to measure:
+
+    TODO
+
+Create an 'implementation.json' description file:
+
+{
+        "type": "implementation",
+        "short-name":"c",
+        "description":"Reference C implementation",
+        "language":"c",
+        "core-source-files":[
+           { "file": "./fib.c"}
+        ],
+        "runner-source-file": { "file": "./runner.c" },
+        "runner-arguments": [
+            {
+                "prefix":"-s ",
+                "value": { "expand": "/experiment/input-size" }
+            }
+        ]
+    }
