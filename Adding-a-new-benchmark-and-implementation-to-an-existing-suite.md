@@ -1,4 +1,4 @@
-This page explains how to add a new benchmark and implementation(s) to an existing benchmark suite, such as the [Ostrich benchmark suite](https://github.com/Sable/Ostrich). It uses the recursive Fibonacci algorithm as a running example to illustrate the process.
+This page explains how to add a new benchmark and implementation(s) to an existing benchmark suite, such as the [Ostrich benchmark suite](https://github.com/Sable/Ostrich). It uses the recursive Fibonacci algorithm to illustrate the process.
 
 # Create a directory for the benchmark
 
