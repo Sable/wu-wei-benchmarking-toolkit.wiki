@@ -45,7 +45,7 @@ Create a file for the core computation. The 'core computation' is the compute-in
 
 Create a runner file. The 'runner' handles the parsing of command-line arguments and any input-output that is outside of the core computation we want to measure:
 
-        #include <stdlib.h>
+    #include <stdlib.h>
     #include <stdio.h>
     #include <sys/time.h>
     #include <string.h>
