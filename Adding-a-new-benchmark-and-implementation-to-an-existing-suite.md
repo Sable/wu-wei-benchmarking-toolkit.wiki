@@ -62,3 +62,11 @@ Create an 'implementation.json' description file:
             }
         ]
     }
+
+# (Optional) Create an output checker script for correctness
+
+    TODO
+
+# Create a JavaScript implementation
+
+    TODO
