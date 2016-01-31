@@ -31,19 +31,19 @@ Create the 'implementations' directory that will contain one (or more) language 
     mkdir implementations
     cd implementations
 
-Create a folder for the C implementation:
+Create a 'c' folder for the C implementation:
     
     mkdir c
     cd c
 
-Create a file for the core computation. The 'core computation' is the compute-intensive section of the algorithm whose execution time we want to measure. Here is a sample C implementation:
+Create a 'fib.c' file for the core computation. The core computation is the compute-intensive section of the algorithm whose execution time we want to measure. Here is a sample C implementation:
     
     int fib(int x) {
         if (x < 2) return x;
         return fib(x-1) + fib(x-2);
     }
 
-Create a runner file. The 'runner' handles the parsing of command-line arguments and any input-output that is outside of the core computation we want to measure:
+Create a 'runner.c' runner file. The runner handles the parsing of command-line arguments and any input-output that is outside of the core computation we want to measure:
 
     #include <stdlib.h>
     #include <stdio.h>
@@ -115,6 +115,20 @@ Create an 'implementation.json' description file:
             }
         ]
     }
+
+Check that the benchmark and implementation JSON description files are valid:
+
+    wu list
+    -> Available benchmark: fib
+    -> Available implementation: c
+
+Check that the benchmark can be compiled correctly:
+   
+    wu build -v fib c
+
+Check that the benchmark can be run correctly:
+
+    wu run -v fib c
 
 # (Optional) Create an output checker script for correctness
 
