@@ -18,9 +18,9 @@ The 'benchmark.json' description file should follow the [benchmark description f
        "description":"Computes the N-th number of the Fibonacci sequence using the recursive algorithm.",
        "version":"0.1.0",
        "input-size":{
-          "small":8,
-          "medium":25,
-          "large":30
+          "small":10,
+          "medium":40,
+          "large":45
        }
     }
 
