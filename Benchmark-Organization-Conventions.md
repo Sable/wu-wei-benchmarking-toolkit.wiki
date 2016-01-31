@@ -47,7 +47,6 @@ It needs to be a valid JSON file according to JSON linters, and have the followi
 | short-name    | String | Short, memorable, easy to remember, unique amongst the suite. Should be the same as the directory name for the benchmark | "lud"      |
 | description   | String | Long description of what the benchmark is computing | "In numerical analysis, Lower-Upper Decomposition [...]"|
 | version       | String | Version number for the benchmark ("X.Y.Z") | "1.0.2" |
-| languages     | Array of Strings | List of language implementations with their canonical language name (see below) | ["c", "js"] |
 | input-size    |  Object | Values for various sizes of input | {small:1, medium:10, large:100} |
 
 ## Version number convention
