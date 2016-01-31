@@ -1,10 +1,6 @@
 Every benchmark follows the following conventions in order to be integrated with the other tools of the suite. Requirements and guidelines for every file follow.
 
     short-name/                      % Unique, memorable, short name for the benchmark
-        +- misc/                     % Benchmark-specific information and supporting files that may be used to generate inputs or may be common to all language implementations 
-        +- input/                    % (Optional) Directory containing input files, generated on-demand
-            +- get                   % Script to generate inputs, return the path to the input generated within
-                                     % the input directory
         +- benchmark.json            % Meta-information about the benchmark, that can be processed by tools
         +- implementation-short-name/               % Source code for language 1
             +- implementation.json      
@@ -13,6 +9,12 @@ Every benchmark follows the following conventions in order to be integrated with
             +- misc/                 % Implementation-specific and benchmark-specific information and support files        
         +- implementation-short-name-2/
             +- ...
+        +- misc/                     % Benchmark-specific information and supporting files that may be used to generate inputs or may be common to all language implementations 
+        +- input/                    % (Optional) Directory containing input files, generated on-demand
+            +- get                   % Script to generate inputs, return the path to the input generated within
+                                     % the input directory
+        +- output/                   % (Optional) May contain an output file after an execution
+            +- check                 % Script to validate the output from an execution
 
 # short-name
 
