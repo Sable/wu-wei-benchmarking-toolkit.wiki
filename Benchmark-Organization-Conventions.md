@@ -1,26 +1,16 @@
 Every benchmark follows the following conventions in order to be integrated with the other tools of the suite. Requirements and guidelines for every file follow.
 
     short-name/                      % Unique, memorable, short name for the benchmark
-        +- Makefile (with capital M) % Driver file for preparing the benchmark to be run, or compiled by   other tools
         +- misc/                     % Benchmark-specific information and supporting files that may be used to generate inputs or may be common to all language implementations 
-        +- input/                    % Generated directory with input data obtained running 'make input'
-            +- small.txt                 
-            +- medium.txt
-            +- large.txt
+        +- input/                    % (Optional) Directory containing input files, generated on-demand
+            +- get                   % Script to generate inputs, return the path to the input generated within
+                                     % the input directory
         +- benchmark.json            % Meta-information about the benchmark, that can be processed by tools
         +- implementation-short-name/               % Source code for language 1
-            +- Makefile (with capital M)
             +- implementation.json      
-            +- core-computation.ext
-            +- misc/                 % Implementation-specific and benchmark-specific information and support files
-            +- compilers/
-                +- compiler-short-name-1/
-                    +- compiler.json   % Benchmark-specific compilation options
-                    +- runner.ext      % Runner file
-               
-                +- compiler-short-name-2/
-                    +- ...
-             
+            +- core-computation.ext  % Compute-intensive core algorithm
+            +- runner.ext            % Runner file for input-output 
+            +- misc/                 % Implementation-specific and benchmark-specific information and support files        
         +- implementation-short-name-2/
             +- ...
 
@@ -30,32 +20,13 @@ This is the name of the benchmark that people will be repeating over and over ag
 
 The name should be all lowercase.
 
-# short-name/Makefile
-
-The Makefile takes the source code, generate multiple versions given experimentation parameters, and output different versions according to particular experiments. 
-
-It needs to support at least the following targets:
-
-| Target          | Explanation                                                              |
-| :-------------- | :----------------------------------------------------------------------  |
-| input/all       | Generate the small, medium, and large input data files in the input dir. |
-| input/small     | Generate the small input in the input dir.                               |
-| input/medium    | Generate the medium input in the input dir.                              |
-| input/large     | Generate the large input in the input dir.                               |
-| bench           | Generate the runnable code for LANG=*name*, where *name* defaults to 'c'.|
-
-| Options         | Explanation                                                              |
-| :-------------- | :----------------------------------------------------------------------  |
-| RUN_DIR         | Output directory for running code generation.                            | 
-
-
 # misc (Miscellaneous)
 
 Supporting files and information that is common for all language implementations. Language-specific information should go into the directory for the particular language implementation.
 
 # input
 
-Generated once the first time the benchmark is prepared. 
+Generated once the first time an implementation is run. 
 
 A 'small'-sized input should take in the order of 0.1 second or less for the reference C implementation to run and is mainly used to quickly ensure correctness of code transformations on the entire benchmark suite. 
 
@@ -77,8 +48,6 @@ It needs to be a valid JSON file according to JSON linters, and have the followi
 | version       | String | Version number for the benchmark ("X.Y.Z") | "1.0.2" |
 | languages     | Array of Strings | List of language implementations with their canonical language name (see below) | ["c", "js"] |
 | input-size    |  Object | Values for various sizes of input | {small:1, medium:10, large:100} |
-| input-ext     | String  | Input file extension | "csv" |
-| random-seed   | Number  | Random seed for data generation and random algorithms | 1337 |
 
 ## Version number convention
 
@@ -98,6 +67,3 @@ All names should be lower-case and be the short mnemonic names people use to ref
 | matlab                  | MATLAB, matlab |
 | opencl                  | OpenCL, opencl |
 | webcl                   | WebCL, webcl |
-
-
-# Language implementations
