@@ -13,3 +13,19 @@ You might need to do 'sudo npm link' for the last step depending on your platfor
 ### Testing the installation
    
     wu help
+
+### Installing a wu-compatible benchmark suite
+
+For now, only the Ostrich Benchmark Suite (https://github.com/Sable/Ostrich) is supported on the 'matlab-version' branch:
+    git clone https://github.com/Sable/Ostrich
+    cd Ostrich
+    git checkout matlab-version
+
+The suite may require additional dependencies, follow the installation instructions [here] (https://github.com/Sable/Ostrich/wiki/Installation).
+
+### Testing the suite installation
+
+From the Ostrich directory:
+    wu list
+
+Should list all available artifacts.
