@@ -7,9 +7,9 @@ Choose a descriptive short name to refer to the benchmark and create a directory
     mkdir benchmarks/fib
     cd benchmarks/fib
 
-# Create a JSON description file for the benchmark
+# Create a 'benchmark.json' description file for the benchmark
 
-The file should follow the [benchmark description format](https://github.com/Sable/wu-wei-benchmarking-toolkit/wiki/Benchmark-Organization-Conventions). Here is a working example for Fibonacci:
+The 'benchmark.json' description file should follow the [benchmark description format](https://github.com/Sable/wu-wei-benchmarking-toolkit/wiki/Benchmark-Organization-Conventions). Here is a working example for Fibonacci:
 
     {
        "type": "benchmark",
