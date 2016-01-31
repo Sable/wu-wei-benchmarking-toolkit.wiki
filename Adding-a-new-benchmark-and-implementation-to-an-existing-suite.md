@@ -3,12 +3,14 @@ This page explains how to add a new benchmark and implementation(s) to an existi
 # Create a directory for the benchmark
 
 Choose a descriptive short name to refer to the benchmark and create a directory with that name under the suite's 'benchmarks' directory :
+
     mkdir benchmarks/fib
     cd benchmarks/fib
 
 # Create a JSON description file for the benchmark
 
 The file should follow the [benchmark description format](https://github.com/Sable/wu-wei-benchmarking-toolkit/wiki/Benchmark-Organization-Conventions). Here is a working example for Fibonacci:
+
     {
        "type": "benchmark",
        "name":"N-th Fibonacci Sequence Number Recursive Computation",
