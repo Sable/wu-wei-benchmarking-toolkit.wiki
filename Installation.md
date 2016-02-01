@@ -24,6 +24,14 @@ For now, only the Ostrich Benchmark Suite (https://github.com/Sable/Ostrich) is 
 
 The suite may require additional dependencies, follow the installation instructions [here] (https://github.com/Sable/Ostrich/wiki/Installation).
 
+### Configure the local installation
+
+Add a 'setup.json' file in the '.wu' directory with the following properties:
+
+    {
+        "platform": <short-name of the platform description file in 'platforms/'>
+    }
+
 ### Testing the suite installation
 
 From the Ostrich directory:
