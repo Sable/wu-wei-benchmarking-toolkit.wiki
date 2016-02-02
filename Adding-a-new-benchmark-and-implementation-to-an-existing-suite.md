@@ -122,10 +122,10 @@ Check that the benchmark and implementation JSON description files are valid:
     wu check fib
     -> should list a 'c' implementation
     
-    wu check fib c --buildconfig
+    wu check fib c --build-config
     -> should list 'gcc' compiler for a valid build configuration
 
-    wu check fib c --runconfig
+    wu check fib c --run-config
     -> should list 'gcc' compiler and 'native' environment as a valid run configuration
 
 Build the c implementation of the benchmark:
