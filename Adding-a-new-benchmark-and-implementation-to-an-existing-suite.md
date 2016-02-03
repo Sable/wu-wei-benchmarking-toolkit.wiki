@@ -117,9 +117,6 @@ Check that the benchmark and implementation JSON description files are valid:
     wu list
     -> 'fib' should be in the list of benchmarks
     -> 'c' should be in the list of implementations
-    
-    wu check fib 
-    -> should list a 'c' implementation
 
 Build the c implementation of the benchmark:
     
