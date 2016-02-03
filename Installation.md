@@ -28,7 +28,7 @@ The suite may require additional dependencies, follow the installation instructi
 Add a 'setup.json' file in the '.wu' directory with the following properties:
 
     {
-        "platform": "mba-2011" # Or the 'short-name' you used for your platform
+        "platform": "mba-2011" # Replace 'mba-2011' with the 'short-name' you used for your own platform
     }
 
 ### Testing the suite installation
