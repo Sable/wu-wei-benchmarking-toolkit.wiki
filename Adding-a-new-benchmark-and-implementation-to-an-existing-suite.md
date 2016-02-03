@@ -129,7 +129,7 @@ Build the c implementation of the benchmark:
 Run the build generated:
 
     wu check fib c gcc --run-config
-    -> should list an run command that uses the 'native' execution environment,
+    -> should list a run command that uses the 'native' execution environment,
     -> then the builds/<id>/runner generated previously,
     -> and all subsequent elements should be resolved (no '<unresolved ...>' element in the command)
     
