@@ -25,10 +25,10 @@ The suite may require additional dependencies, follow the installation instructi
 
 ### Configure the local installation
 
-Add a 'setup.json' file in the '.wu' directory with the following properties:
+Add a 'setup.json' file in the '.wu' directory with the following properties. Replace 'mba-2011' with the 'short-name' you used for your own platform:
 
     {
-        "platform": "mba-2011" # Replace 'mba-2011' with the 'short-name' you used for your own platform
+        "platform": "mba-2011"
     }
 
 ### Testing the suite installation
