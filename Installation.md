@@ -15,13 +15,11 @@
 
 ### Installing a wu-compatible benchmark suite
 
-For now, only the Ostrich Benchmark Suite (https://github.com/Sable/Ostrich) is supported on the 'matlab-version' branch. In a different directory from the wu-wei-benchmarking-toolkit repository, do:
+For now, only the Ostrich Benchmark Suite version 2 (https://github.com/Sable/Ostrich2) is supported. In a different directory from the wu-wei-benchmarking-toolkit repository, do:
     
-    git clone https://github.com/Sable/Ostrich
-    cd Ostrich
-    git checkout matlab-version
+    git clone https://github.com/Sable/Ostrich2
 
-The suite may require additional dependencies, follow the installation instructions [here] (https://github.com/Sable/Ostrich/wiki/Installation).
+The suite may require additional dependencies, follow the installation instructions [here] (https://github.com/Sable/Ostrich2/wiki/Installation).
 
 ### Configure the local installation
 
