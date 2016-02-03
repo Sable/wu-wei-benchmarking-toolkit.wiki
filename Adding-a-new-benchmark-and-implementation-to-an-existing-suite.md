@@ -49,7 +49,6 @@ Create a 'runner.c' runner file. The runner handles the parsing of command-line 
     #include <stdio.h>
     #include <sys/time.h>
     #include <string.h>
-    #include "fib.c"
 
     typedef struct __stopwatch_t{
         struct timeval begin;
@@ -89,8 +88,8 @@ Create a 'runner.c' runner file. The runner handles the parsing of command-line 
             printf("usage: %s x\n", argv[0]);
             return 0;
         }
-
-        int n = atoi(argv[1]);
+        
+        int n = atoi(argv[1]); 
         stopwatch_start(&sw);
         int x = fib(n);
         stopwatch_stop(&sw);
@@ -119,24 +118,27 @@ Check that the benchmark and implementation JSON description files are valid:
     -> 'fib' should be in the list of benchmarks
     -> 'c' should be in the list of implementations
     
-    wu check fib
+    wu check fib 
     -> should list a 'c' implementation
-    
-    wu check fib c --build-config
-    -> should list 'gcc' compiler for a valid build configuration
-
-    wu check fib c --run-config
-    -> should list 'gcc' compiler and 'native' environment as a valid run configuration
 
 Build the c implementation of the benchmark:
-   
+    
+    wu check fib c gcc --build-config
+    -> should list a compilation command for gcc that has no '<unresolved ...>' element
+
     wu build -v fib c
-    -> should print compilation success for every compatible compiler
+    -> Note the builds/<id> value
 
-Run the c implementation of the benchmark:
+Run the build generated:
 
-    wu run -v fib c
-    -> should print execution success for every valid run configuration
+    wu check fib c gcc --run-config
+    -> should list an run command that uses the 'native' execution environment,
+    -> then the builds/<id>/runner generated previously,
+    -> and all subsequent elements should be resolved (no '<unresolved ...>' element in the command)
+    
+    wu run -v fib c gcc
+    -> should output a running time of ~1s and an output of '102334155'
+
 
 # (Optional) Create an output checker script for correctness
 
