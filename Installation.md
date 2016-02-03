@@ -6,9 +6,8 @@
    
     git clone https://github.com/Sable/wu-wei-benchmark-toolkit
     cd wu-wei-benchmark-toolkit
-    npm link
+    npm link # (you may need to do sudo)
 
-You might need to do 'sudo npm link' for the last step depending on your platform and file system permissions.
 
 ### Testing the installation
    
@@ -16,7 +15,7 @@ You might need to do 'sudo npm link' for the last step depending on your platfor
 
 ### Installing a wu-compatible benchmark suite
 
-For now, only the Ostrich Benchmark Suite (https://github.com/Sable/Ostrich) is supported on the 'matlab-version' branch:
+For now, only the Ostrich Benchmark Suite (https://github.com/Sable/Ostrich) is supported on the 'matlab-version' branch. In a different directory from the wu-wei-benchmarking-toolkit repository, do:
     
     git clone https://github.com/Sable/Ostrich
     cd Ostrich
@@ -29,7 +28,7 @@ The suite may require additional dependencies, follow the installation instructi
 Add a 'setup.json' file in the '.wu' directory with the following properties:
 
     {
-        "platform": <short-name of the platform description file in 'platforms/'>
+        "platform": "mba-2011" # Or the 'short-name' you used for your platform
     }
 
 ### Testing the suite installation
