@@ -1,1 +1,1 @@
-Welcome to the wu-wei-benchmark-toolkit wiki!
+Welcome to the wu-wei-benchmarking-toolkit wiki!
