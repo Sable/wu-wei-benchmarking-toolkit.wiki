@@ -136,6 +136,7 @@ Run the build generated:
     wu run -v fib c gcc
     -> should output a running time of ~1s and an output of '102334155'
 
+# (Optional) Split core computation from I/O and input preparation
 
 # (Optional) Create an output checker script for correctness
 
