@@ -29,6 +29,8 @@ Add a 'setup.json' file in the '.wu' directory with the following properties. Re
         "platform": "mba-2011"
     }
 
+See more about how to [add local platform information](Add local platform information).
+
 ### Testing the suite installation
 
 From the Ostrich directory:
