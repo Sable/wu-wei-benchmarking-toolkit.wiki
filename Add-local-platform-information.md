@@ -2,7 +2,7 @@ Wu provides custom platform information by the command `wu platform`.  With spec
 
 There are three steps to add local platform information.
 
-### Step 1: Create a folder and save local platform information in it
+### Step 1: Save local platform information
 
 ```
 mkdir platform/mbp-username
