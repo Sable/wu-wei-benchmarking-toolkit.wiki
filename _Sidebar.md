@@ -1,6 +1,6 @@
 ## Pre-requisite
 
-1. [Terminology](Terminology) & [Conversions](Benchmark Organization Conventions)
+1. [Terminology](Terminology) & [Conventions](Benchmark Organization Conventions)
 1. [Installation](Installation)
 1. [Configuration](Add local platform information)
 
