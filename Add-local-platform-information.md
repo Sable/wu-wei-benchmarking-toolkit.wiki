@@ -7,7 +7,11 @@ There are three steps to add local platform information.
 ```
 mkdir platform/mbp-username
 wu platform > platform/mbp-username/platform.json
+--  Please give a short name to your computer
+--  (For example, mbp-2011 / win-user / linux-fans)
+    Enter name:     <--- type a short name
 ```
+
 
 ### Step 2: Modify `.wu/setup.json`
 
