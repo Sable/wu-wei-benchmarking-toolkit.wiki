@@ -6,6 +6,7 @@
    
     git clone https://github.com/Sable/wu-wei-benchmarking-toolkit
     cd wu-wei-benchmarking-toolkit
+    # Install all of Wu Wei dependencies
     npm install
     # (you may need to do sudo for the following command)
     npm link 
