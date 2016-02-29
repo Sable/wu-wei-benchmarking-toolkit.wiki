@@ -7,9 +7,9 @@ Choose a descriptive short name to refer to the benchmark and create a directory
     mkdir benchmarks/fib
     cd benchmarks/fib
 
-# Create a 'benchmark.json' description file for the benchmark in the Fib folder
+# Create a 'benchmark.json' description file for the benchmark in the benchmark/[benchmark name] folder
 
-The 'benchmark.json' description file should follow the [benchmark description format](https://github.com/Sable/wu-wei-benchmarking-toolkit/wiki/Benchmark-Organization-Conventions). Here is a working example for Fibonacci:
+The 'benchmark.json' (in this case it will be in the fib folder) description file should follow the [benchmark description format](https://github.com/Sable/wu-wei-benchmarking-toolkit/wiki/Benchmark-Organization-Conventions). Here is a working example for Fibonacci:
 
     {
        "type": "benchmark",
@@ -43,7 +43,7 @@ Create a 'fib.c' file for the core computation. The core computation is the comp
         return fib(x-1) + fib(x-2);
     }
 
-Create a 'runner.c' runner file. The runner handles the parsing of command-line arguments and any input-output that is outside of the core computation we want to measure:
+Create a 'runner.c' runner file in the ../implementations/c folder for the benchmark. The runner handles the parsing of command-line arguments and any input-output that is outside of the core computation we want to measure:
 
     #include <stdlib.h>
     #include <stdio.h>
