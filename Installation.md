@@ -6,7 +6,8 @@
    
     git clone https://github.com/Sable/wu-wei-benchmarking-toolkit
     cd wu-wei-benchmarking-toolkit
-    npm link # (you may need to do sudo)
+    # (you may need to do sudo for the following command)
+    npm link 
 
 
 ### Testing the installation
