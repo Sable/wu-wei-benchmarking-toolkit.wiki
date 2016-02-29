@@ -96,7 +96,7 @@ Create a 'runner.c' runner file in the ../implementations/c folder for the bench
         printf("{ \"time\": %f, \"output\": %d }\n", get_interval_by_sec(&sw), x);
     }
 
-Create an 'implementation.json' description file:
+Create an 'implementation.json' in the benchmark c directory description file:
 
     {
         "type": "implementation",
