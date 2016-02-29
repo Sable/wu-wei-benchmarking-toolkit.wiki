@@ -4,8 +4,8 @@
 
 ### Install toolkit
    
-    git clone https://github.com/Sable/wu-wei-benchmark-toolkit
-    cd wu-wei-benchmark-toolkit
+    git clone https://github.com/Sable/wu-wei-benchmarking-toolkit
+    cd wu-wei-benchmarking-toolkit
     npm link # (you may need to do sudo)
 
 
