@@ -24,16 +24,6 @@ For now, only the Ostrich Benchmark Suite version 2 (https://github.com/Sable/Os
 
 The suite may require additional dependencies, follow the installation instructions [here] (https://github.com/Sable/Ostrich2/wiki/Installation).
 
-### Configure the local installation
-
-Add a 'setup.json' file in the '.wu' directory with the following properties. Replace 'mba-2011' with the 'short-name' you used for your own platform:
-
-    {
-        "platform": "mba-2011"
-    }
-
-See more about how to [add local platform information](Add local platform information).
-
 ### Testing the suite installation
 
 From the Ostrich directory:
