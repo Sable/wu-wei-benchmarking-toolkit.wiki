@@ -1,10 +1,14 @@
-## Pre-requisite
+## Table of Contents
 
-1. [Terminology](Terminology) & [Conventions](Benchmark Organization Conventions)
-1. [Installation](Installation)
-1. [Configuration](Add local platform information)
-
-## Contribution
-
-1. [Add a new benchmark](Adding a new benchmark and implementation to an existing suite)
-2. [Configure implementation.json](Adding multiple parameters in implementation.json)
+- Introduction
+  + [Terminology](Terminology) | [Conventions](Benchmark Organization Conventions)
+- [Installation](Installation)
+- [Configuration](Add local platform information)
+- Contribution
+  + [Add a new benchmark](Adding a new benchmark and implementation to an existing suite)
+  + [Configure implementation.json](Adding multiple parameters in   implementation.json)
+  + [Add a new compiler](Adding a new compiler) // To-do
+  + [Add a new implementation](Adding a new implementation) // To-do
+- Development // To-do
+  + [Work with commands](Work with commands)
+  + [Customize jobs](Customize jobs)
