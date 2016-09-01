@@ -1,1 +1,1 @@
-Welcome to the wu-wei-benchmarking-toolkit wiki!
+Welcome to the wu-wei-benchmarking-toolkit wiki! This wiki is not maintained anymore but kept for archiving purposes. Please refer to the [Wu-Wei handbook](https://github.com/Sable/wu-wei-handbook) for the most up-to-date information.
