@@ -1,40 +1,11 @@
 Every benchmark follows the following conventions in order to be integrated with the other tools of the suite. Requirements and guidelines for every file follow.
 
-    short-name/                      % Unique, memorable, short name for the benchmark
-        +- benchmark.json            % Meta-information about the benchmark, that can be processed by tools
-        +- implementation-short-name/               % Source code for language 1
-            +- implementation.json      
-            +- core-computation.ext  % Compute-intensive core algorithm
-            +- runner.ext            % Runner file for input-output 
-            +- misc/                 % Implementation-specific and benchmark-specific information and support files        
-        +- implementation-short-name-2/
-            +- ...
-        +- misc/                     % Benchmark-specific information and supporting files that may be used to generate inputs or may be common to all language implementations 
-        +- input/                    % (Optional) Directory containing input files, generated on-demand
-            +- get                   % Script to generate inputs, return the path to the input generated within
-                                     % the input directory
-        +- output/                   % (Optional) May contain an output file after an execution
-            +- check                 % Script to validate the output from an execution
-
 # short-name
 
 This is the name of the benchmark that people will be repeating over and over again both to access it on the filesystem, think about the results, and explain their empirical results orally in team meetings and presentations. Ideally it should be 2-3 syllables, short to type, easy to remember. Otherwise, if the name comes from another benchmark suite and is well established, that should take priority over the previous requirement.
 
 The name should be all lowercase.
 
-# misc (Miscellaneous)
-
-Supporting files and information that is common for all language implementations. Language-specific information should go into the directory for the particular language implementation.
-
-# input
-
-Generated once the first time an implementation is run. 
-
-A 'small'-sized input should take in the order of 0.1 second or less for the reference C implementation to run and is mainly used to quickly ensure correctness of code transformations on the entire benchmark suite. 
-
-A 'medium'-sized input should take in the order of 1-10 seconds for the reference C implementation to and is suitable for performance evaluation of numerical programs (since the other language implementations might be multiple times slower).
-
-A 'large'-sized input should take more than 10 seconds to run for the reference C implementation and is used to stress test the implementation and see if the results for the "medium"-sized version still hold on larger inputs.
 
 # benchmark.json
 
@@ -50,6 +21,14 @@ It needs to be a valid JSON file according to JSON linters, and have the followi
 | description   | String | Long description of what the benchmark is computing | "In numerical analysis, Lower-Upper Decomposition [...]"|
 | version       | String | Version number for the benchmark ("X.Y.Z") | "1.0.2" |
 | input-size    |  Object | Values for various sizes of input | {small:1, medium:10, large:100} |
+
+# input-size 
+
+A 'small'-sized input should take in the order of 0.1 second or less for the reference C implementation to run and is mainly used to quickly ensure correctness of code transformations on the entire benchmark suite. 
+
+A 'medium'-sized input should take in the order of 1-10 seconds for the reference C implementation to and is suitable for performance evaluation of numerical programs (since the other language implementations might be multiple times slower).
+
+A 'large'-sized input should take more than 10 seconds to run for the reference C implementation and is used to stress test the implementation and see if the results for the "medium"-sized version still hold on larger inputs.
 
 ## Version number convention
 
